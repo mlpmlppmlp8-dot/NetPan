@@ -1,0 +1,6 @@
+{
+  "name": "PanGrid 盘格 · 全网盘聚合搜索引擎",
+  "description": "多网盘并发聚合搜索与下载工作台，覆盖夸克、阿里云盘、百度网盘、115、迅雷、123云盘、UC、天翼、PikPak、磁力与 GitHub Releases，支持实时链路检测、提取码自动解析与批量导出下载。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
